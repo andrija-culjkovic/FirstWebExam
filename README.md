@@ -8,13 +8,13 @@ The website content is written in **Serbian** (`lang="sr"`).
 
 ## ✨ Features
 
-- **Fixed navigation bar** with animated underline links
+- **Fixed navigation bar** with animated underline links and an accessible mobile menu
 - **Hero section** with a full-screen background image and a call-to-action button
 - **About section** – two-column layout (text + image) that stacks on small screens
 - **Gallery** – responsive CSS Grid with hover zoom and a sliding title overlay
 - **Services & price list** – styled table with zebra rows and hover highlight
-- **Contact form** – name, email, phone, service selector and message, with built-in HTML validation
-- **Footer** – address, contact info, quick links and social links
+- **Contact form** – name, email, phone, service selector and message, with built-in HTML validation and local demo confirmation (no data sent)
+- **Footer** – fictional address and contact info, quick links and placeholder social links
 - **Responsive layout** – breakpoints at 768px and 480px
 
 ## 🛠️ Technologies
@@ -23,8 +23,9 @@ The website content is written in **Serbian** (`lang="sr"`).
 |------------|----------|
 | HTML5 | Semantic page structure |
 | CSS3 | Flexbox, Grid, transitions, media queries |
+| JavaScript | Mobile navigation, local demo form |
 
-No JavaScript is used in this project.
+A small vanilla JavaScript file controls the mobile menu and keeps the demo form local. No backend is used.
 
 ## 📁 Project Structure
 
@@ -39,7 +40,10 @@ FirstWebExam/
 │   ├── artwork1.jpg
 │   ├── artwork2.jpg
 │   ├── artwork3.jpg
-│   └── artwork4.jpg
+│   ├── artwork4.jpg
+│   └── logo.png
+├── js/
+│   └── script.js
 └── README.md
 ```
 
@@ -55,7 +59,7 @@ FirstWebExam/
    ```
 3. Open `index.html` in your browser (or use the *Live Server* extension in VS Code).
 
-No build tools or dependencies are required.
+No build tools, dependencies, or archive extraction are required. The contact form is a static demo and does not submit or store data.
 
 ## 📄 Page Sections
 
@@ -75,7 +79,6 @@ No build tools or dependencies are required.
 
 ## 🔮 Possible Improvements
 
-- Add JavaScript for a working mobile hamburger menu
 - Connect the contact form to a backend or an email service
 - Add a lightbox for the gallery images
 - Add a language switcher (Serbian / English)
@@ -87,4 +90,4 @@ GitHub: [@andrija-culjkovic](https://github.com/andrija-culjkovic)
 
 ## 📜 License
 
-This project was made for educational purposes. The atelier, its address, phone number and email are fictional.
+This project was made for educational purposes. The atelier, its address, phone number and email are fictional. The existing gallery images include embedded Freepik Company S.L. attribution. Third-party images remain subject to their original rights and licenses; no license to those images is granted by this README.
