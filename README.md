@@ -1,10 +1,12 @@
 # 🎨 FirstWebExam – Atelje Čuljković
 
-A responsive, single-page website for a fictional painting atelier, **Atelje Čuljković**. Built with plain HTML and CSS as my first web exam project.
+A responsive, single-page website for a fictional painting atelier, **Atelje Čuljković**. Built with HTML, CSS and vanilla JavaScript as my first web exam project.
 
 The website content is written in **Serbian** (`lang="sr"`).
 
 ---
+
+<p align="center"><img src="images/artwork1.jpg" alt="Atelje Čuljković gallery work 1" width="31%"> <img src="images/artwork2.jpg" alt="Atelje Čuljković gallery work 2" width="31%"> <img src="images/artwork3.jpg" alt="Atelje Čuljković gallery work 3" width="31%"></p>
 
 ## ✨ Features
 
