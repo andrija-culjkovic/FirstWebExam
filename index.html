@@ -10,16 +10,17 @@
     <!-- Header i Navigacija -->
     <header>
         <nav class="navbar">
-            <div class="nav-brand">
-                <div class="logo">
-                    <span class="logo-line1">ATELJE</span>
-                    <span class="logo-line2">ČULJKOVIĆ</span>
-                    <span class="logo-line3">A | Č</span>
-                </div>
-            </div>
+            <a class="nav-brand" href="#home">
+                <svg viewBox="0 0 60 52" width="54" height="47" aria-hidden="true">
+                    <path d="M2 45Q15 24 29 4L34 2Q33 24 39 49L32 46 28 14 10 42Z"/>
+                    <path d="M4 34Q26 26 45 30Q34 30 5 39ZM50 14C36 11 19 34 23 43C26 50 45 47 57 34Q38 49 30 41C26 36 41 15 50 14Z"/>
+                    <circle cx="50" cy="7" r="4.7" fill="#bc4924"/>
+                </svg>
+                Atelje Čuljković
+            </a>
             <ul class="nav-menu" id="mainNavigation">
                 <li><a href="#home" class="nav-link">Početna</a></li>
-                <li><a href="#about" class="nav-link">O Ateljeu</a></li>
+                <li><a href="#about" class="nav-link">O ateljeu</a></li>
                 <li><a href="#gallery" class="nav-link">Galerija</a></li>
                 <li><a href="#services" class="nav-link">Usluge</a></li>
                 <li><a href="#contact" class="nav-link">Kontakt</a></li>
@@ -35,18 +36,18 @@
     <!-- Hero Sekcija -->
     <section id="home" class="hero">
         <div class="hero-content">
-            <h1>Dobrodošli u Atelje Čuljković</h1>
+            <h1><span class="eyebrow">Dobrodošli u</span>Atelje<br><em>Čuljković</em><span class="dot">.</span></h1>
             <p>Mesto gde se stvara umetnost i budi kreativnost</p>
-            <a href="#gallery" class="cta-button">Pogledaj Naše Radove</a>
+            <a href="#gallery" class="cta-button">Pogledaj naše radove</a>
         </div>
     </section>
 
     <!-- About Sekcija-->
     <section id="about" class="about">
         <div class="container">
-            <h2>O Našem Ateljeu</h2>
             <div class="about-content">
                 <div class="about-text">
+                    <h2>O našem <em>ateljeu</em></h2>
                     <p>Atelje Čuljković je osnovan sa ciljem da pruži prostor za stvaranje i učenje umetnosti. Naš tim stručnih umetnika vodi različite programe prilagođene svim nivolima znanja.</p>
                     <p>Bavimo se slikarstvom, crtanjem, grafičkim dizajnom i organizacijom umetničkih radionica. Naš atelje je opremljen savremenim materijalima i pruža inspirativnu atmosferu za stvaralaštvo.</p>
                 </div>
@@ -60,18 +61,18 @@
     <!-- Galerija -->
     <section id="gallery" class="gallery">
         <div class="container">
-            <h2>Naši Radovi</h2>
+            <h2>Naši <em>radovi</em></h2>
             <div class="gallery-grid">
                 <div class="gallery-item">
                     <img src="images/artwork1.jpg" alt="Umetničko delo 1" class="gallery-image">
                     <div class="gallery-overlay">
-                        <h3>Apstraktna Kompozicija</h3>
+                        <h3>Apstraktna kompozicija</h3>
                     </div>
                 </div>
                 <div class="gallery-item">
                     <img src="images/artwork2.jpg" alt="Umetničko delo 2" class="gallery-image">
                     <div class="gallery-overlay">
-                        <h3>Pejzaž Ulja</h3>
+                        <h3>Pejzaž ulja</h3>
                     </div>
                 </div>
                 <div class="gallery-item">
@@ -83,7 +84,7 @@
                 <div class="gallery-item">
                     <img src="images/artwork4.jpg" alt="Umetničko delo 4" class="gallery-image">
                     <div class="gallery-overlay">
-                        <h3>Moderna Apstrakcija</h3>
+                        <h3>Moderna apstrakcija</h3>
                     </div>
                 </div>
             </div>
@@ -93,7 +94,7 @@
     <!-- Sekcija Usluga-->
     <section id="services" class="services">
         <div class="container">
-            <h2>Naše Usluge i Cenovnik</h2>
+            <h2>Naše usluge i cenovnik</h2>
             <div class="table-container">
                 <table class="price-table">
                     <thead>
@@ -144,7 +145,7 @@
     <!-- Kontakt Sekcija -->
     <section id="contact" class="contact">
         <div class="container">
-            <h2>Kontaktirajte Nas</h2>
+            <h2>Kontaktirajte nas</h2>
             <form class="contact-form" id="contactForm">
                 <div class="form-group">
                     <label for="name">Ime i prezime:</label>
@@ -173,7 +174,7 @@
                     <label for="message">Poruka:</label>
                     <textarea id="message" name="message" rows="5" required></textarea>
                 </div>
-                <button type="submit" class="submit-btn">Pošalji Poruku</button>
+                <button type="submit" class="submit-btn">Pošalji poruku</button>
                 <p class="form-note">Demo obrazac: podaci se ne šalju.</p>
                 <p id="formStatus" class="form-status" role="status"></p>
             </form>
